@@ -1,0 +1,6 @@
+{
+  "name": "Synchronized Watch Party",
+  "description": "A real-time co-watching platform with synchronized video player controls, interactive chat, and live camera / screen sharing to watch matches and movies together with friends.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
